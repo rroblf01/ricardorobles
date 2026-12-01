@@ -28,6 +28,17 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    url: "https://cvbuilder.ricardorobles.es/",
+    title: "CV Builder",
+    description:
+      "Una herramienta para crear currículums profesionales de forma sencilla y rápida. Permite importar tu CV, elegir diferentes plantillas y mejorar con IA el contenido de tu CV.",
+    imgPath: "/assets/cvbuilder.webp",
+    sources: [
+      {url: "https://github.com/rroblf01/cvbuilder", text: "Code"},
+    ],
+    techs: [TECHS.django, TECHS.python, TECHS.html, TECHS.css, TECHS.javascript]
+  },
+  {
     url: "https://ule-curso-python.ricardorobles.es/",
     title: "Ule Curso Python",
     description:
