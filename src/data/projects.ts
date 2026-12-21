@@ -28,6 +28,17 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    url: "https://rroblf01.github.io/foundry/",
+    title: "Foundry",
+    description:
+      "Foundry es un framework web para Go inspirado en la filosofía batteries-included de Django",
+    imgPath: "/assets/foundry.webp",
+    sources: [
+      {url: "https://github.com/rroblf01/foundry", text: "Code"},
+    ],
+    techs: [TECHS.golang]
+  },
+  {
     url: "https://cvbuilder.ricardorobles.es/",
     title: "CV Builder",
     description:
